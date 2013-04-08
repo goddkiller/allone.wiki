@@ -2,7 +2,7 @@ allone的新功能，把[mustache](http://mustache.github.com/)编译成一个�
 
 可以用于各种需要通过js拼字符串，但是又不能引入mustache.js的场景
 
-例如，你有一个mustache的模板文件，hello.jst (jst扩展名无其他意义，命名为.txt等均可)
+例如，你有一个mustache的模板文件，test.jst (jst扩展名无其他意义，命名为.txt等均可)
 
     <table>
         {{#items}}
