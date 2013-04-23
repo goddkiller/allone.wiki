@@ -1,3 +1,8 @@
+2013-4-23
+---
+
+1. 增加了[table组件](https://github.com/goddkiller/spmroot/blob/master/template/front-root-template/1.0.0/template/js/sea-modules/front/components/1.0.0/example/table/table.md)和[日历组件](https://github.com/goddkiller/spmroot/blob/master/template/front-root-template/1.0.0/template/js/sea-modules/front/components/1.0.0/example/datepicker/datepicker.md)和文档
+
 2013-4-8
 ---
 
