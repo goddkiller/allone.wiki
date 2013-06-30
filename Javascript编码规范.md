@@ -1,4 +1,4 @@
-
+###Javascript编码规范
 
 ####语言规范
 
@@ -55,7 +55,7 @@
 		this.bar = function () {...}
 	}
  
-#######闭包
+#####闭包
 
  	无法避免使用时，请小心。
     var myFunc = (function (num) {
@@ -79,17 +79,17 @@
     }
     init();
 
-######eval()
+#####eval()
 
  	除了ajax返回结果解析外，不使用
 
-######with
+#####with
 
  	不使用。
  	使用 with 让你的代码在语义上变得不清晰. 
  	而且with会效率低下。
 
-######this
+#####this
 
  	只在对象构造器、方法和闭包内使用，尽量不在闭包内使用。
 
@@ -98,20 +98,20 @@
 	构造器调用时，解析器会创建一个Object，this指针为这个Object，默认这个Object会被返回
 	apply或call可以通过第一个参数指定调用时的this指针。
  
-######for-in
+#####for-in
 
  	只对{}对象使用
  	对 Array 用 for-in 循环有时会出错. 因为它并不是从 0 到 length - 1 进行遍历, 而是所有出现在对象及其原型链的键值.
 
-######Array和Object直接量
+#####Array和Object直接量
 
  	请不要用new Array和new Object，而是使用直接量
 
-######修改内置对象的prototype
+#####修改内置对象的prototype
 
  	不允许修改
 
-IE下的条件注释
+#####IE下的条件注释
 
 	不允许使用 /*@cc_on if (@_jscript) { return 2######@*/  3; /*@ } @*/
 
