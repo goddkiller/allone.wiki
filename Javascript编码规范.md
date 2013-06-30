@@ -1,4 +1,4 @@
-###Javascript编码规范
+
 
 ####语言规范
 
@@ -55,7 +55,7 @@
 		this.bar = function () {...}
 	}
  
- **闭包**
+#######闭包**
 
  	无法避免使用时，请小心。
     var myFunc = (function (num) {
